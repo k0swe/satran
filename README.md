@@ -14,5 +14,5 @@ The MK3 Satellite Rotator is fully open source, allowing you to 3D-print the
 parts at home for free and solder the PCBs by hand. Enjoy!
 
 If you invent upgrades or find new ways of using the SATRAN, we hope that you
-[contact us](https://www.satran.io/support/) and share your designs so we can
+[contact us](https://satran.danaco.se/support/) and share your designs so we can
 post it here on the website for all to enjoy.
