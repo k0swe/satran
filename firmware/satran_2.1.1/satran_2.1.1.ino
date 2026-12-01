@@ -1,7 +1,7 @@
 /********************************************
  * Satran Firmware MK2/3 v2.1.1
  * Daniel Nikolajsen 2022 <satran@danaco.se>
- * www.satran.io
+ * satran.danaco.se
  * Creative Commons BY-NC-SA 2.0
  *******************************************/
 
